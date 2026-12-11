@@ -46114,6 +46114,33 @@
     "id": "hBP09-111"
   },
   {
+    "image": "cardListImages/hPR/hBP10-062_P.png",
+    "name": "一条莉々華",
+    "type": "成員",
+    "tag": "#DEV_IS / #ReGLOSS / #料理 / #語学",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紫",
+    "hp": 150,
+    "bloom": "1st",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": null,
+    "effectB": {
+      "name": "リラックスプレジデント",
+      "effect": "從自己的牌組展示1張「莉々華が作ったご飯食べられるよね？」並加入手牌。將牌組重新洗牌。"
+    },
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_purple.png","icons/arts_null.png"],
+      "name": "てこやふ",
+      "damage": "50+",
+      "specialAttackImage": null,
+      "effect": "自己的存檔區每有1張「限界飯」，這個藝能傷害+10。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-062"
+  },
+  {
     "image": "cardListImages/hEB01/hEB01-001_OSR.png",
     "name": "ときのそら",
     "type": "主推",
@@ -55712,6 +55739,42 @@
     "id": "hY01-015"
   },
   {
+    "image": "cardListImages/hPR/hY01-018_P.png",
+    "name": "白エール",
+    "type": "吶喊",
+    "product": "PR卡",
+    "color": "白",
+    "yellEffect": null,
+    "id": "hY01-018"
+  },
+  {
+    "image": "cardListImages/hPR/hY01-019_P.png",
+    "name": "白エール",
+    "type": "吶喊",
+    "product": "PR卡",
+    "color": "白",
+    "yellEffect": null,
+    "id": "hY01-019"
+  },
+  {
+    "image": "cardListImages/hPR/hY01-020_P.png",
+    "name": "白エール",
+    "type": "吶喊",
+    "product": "PR卡",
+    "color": "白",
+    "yellEffect": null,
+    "id": "hY01-020"
+  },
+  {
+    "image": "cardListImages/hPR/hY01-021_P.png",
+    "name": "白エール",
+    "type": "吶喊",
+    "product": "PR卡",
+    "color": "白",
+    "yellEffect": null,
+    "id": "hY01-021"
+  },
+  {
     "image": "cardListImages/hY0/hY02-001_C.png",
     "name": "緑エール",
     "type": "吶喊",
@@ -55991,6 +56054,24 @@
     "id": "hY03-018"
   },
   {
+    "image": "cardListImages/hPR/hY03-021_P.png",
+    "name": "赤エール",
+    "type": "吶喊",
+    "product": "PR卡",
+    "color": "紅",
+    "yellEffect": null,
+    "id": "hY03-021"
+  },
+  {
+    "image": "cardListImages/hPR/hY03-022_P.png",
+    "name": "赤エール",
+    "type": "吶喊",
+    "product": "PR卡",
+    "color": "紅",
+    "yellEffect": null,
+    "id": "hY03-022"
+  },
+  {
     "image": "cardListImages/hY0/hY04-001_C.png",
     "name": "青エール",
     "type": "吶喊",
@@ -56126,6 +56207,33 @@
     "id": "hY04-015"
   },
   {
+    "image": "cardListImages/hPR/hY04-018_P.png",
+    "name": "青エール",
+    "type": "吶喊",
+    "product": "PR卡",
+    "color": "藍",
+    "yellEffect": null,
+    "id": "hY04-018"
+  },
+  {
+    "image": "cardListImages/hPR/hY04-019_P.png",
+    "name": "青エール",
+    "type": "吶喊",
+    "product": "PR卡",
+    "color": "藍",
+    "yellEffect": null,
+    "id": "hY04-019"
+  },
+  {
+    "image": "cardListImages/hPR/hY04-020_P.png",
+    "name": "青エール",
+    "type": "吶喊",
+    "product": "PR卡",
+    "color": "藍",
+    "yellEffect": null,
+    "id": "hY04-020"
+  },
+  {
     "image": "cardListImages/hY0/hY05-001_C.png",
     "name": "紫エール",
     "type": "吶喊",
@@ -56234,6 +56342,15 @@
     "id": "hY05-012"
   },
   {
+    "image": "cardListImages/hPR/hY05-015_P.png",
+    "name": "紫エール",
+    "type": "吶喊",
+    "product": "PR卡",
+    "color": "紫",
+    "yellEffect": null,
+    "id": "hY05-015"
+  },
+  {
     "image": "cardListImages/hY0/hY06-001_C.png",
     "name": "黄エール",
     "type": "吶喊",
@@ -56340,5 +56457,23 @@
     "color": "黃",
     "yellEffect": null,
     "id": "hY06-012"
+  },
+  {
+    "image": "cardListImages/hPR/hY06-015_P.png",
+    "name": "黄エール",
+    "type": "吶喊",
+    "product": "PR卡",
+    "color": "黃",
+    "yellEffect": null,
+    "id": "hY06-015"
+  },
+  {
+    "image": "cardListImages/hPR/hY06-016_P.png",
+    "name": "黄エール",
+    "type": "吶喊",
+    "product": "PR卡",
+    "color": "黃",
+    "yellEffect": null,
+    "id": "hY06-016"
   }
 ]
