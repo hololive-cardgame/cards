@@ -2853,6 +2853,30 @@
     "id": "hBP01-032"
   },
   {
+    "image": "cardListImages/hBP10/hBP01-032_C_03.png",
+    "name": "アキ・ローゼンタール",
+    "type": "成員",
+    "tag": "#JP / #1期生 / #ハーフエルフ / #お酒",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "綠",
+    "hp": 100,
+    "bloom": "Debut",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": null,
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_null.png"],
+      "name": "アロ～ナ！",
+      "damage": 30,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": "這個成員沒有張數限制",
+    "id": "hBP01-032"
+  },
+  {
     "image": "cardListImages/hBP01/hBP01-033_U.png",
     "name": "アキ・ローゼンタール",
     "type": "成員",
@@ -3077,6 +3101,30 @@
     "type": "成員",
     "tag": "#JP / #3期生 / #ケモミミ",
     "product": "補充包「エンチャントレガリア (hBP05)」",
+    "color": "綠",
+    "hp": 90,
+    "bloom": "Debut",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": null,
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_green.png"],
+      "name": "こんぺこー！",
+      "damage": "20+",
+      "specialAttackImage": null,
+      "effect": "可以擲1次骰子：偶數時，這個藝能傷害+20。"
+    },
+    "art2": null,
+    "extra": "這個成員沒有張數限制",
+    "id": "hBP01-038"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP01-038_C_03.png",
+    "name": "兎田ぺこら",
+    "type": "成員",
+    "tag": "#JP / #3期生 / #ケモミミ",
+    "product": "補充包「グローリー・エコー (hBP10)」",
     "color": "綠",
     "hp": 90,
     "bloom": "Debut",
@@ -13061,6 +13109,30 @@
     "id": "hBP03-009"
   },
   {
+    "image": "cardListImages/hBP10/hBP03-009_C_03.png",
+    "name": "姫森ルーナ",
+    "type": "成員",
+    "tag": "#JP / #4期生 / #ベイビー",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "白",
+    "hp": 90,
+    "bloom": "Debut",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": null,
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_null.png"],
+      "name": "みんな～、おりゅ～？",
+      "damage": 10,
+      "specialAttackImage": null,
+      "effect": "帶有「ルーナイト」的成員不在自己的舞台上時，從自己的牌組展示1張「ルーナイト」，附加給自己的成員。將牌組重新洗牌。"
+    },
+    "art2": null,
+    "extra": "這個成員沒有張數限制",
+    "id": "hBP03-009"
+  },
+  {
     "image": "cardListImages/hBP03/hBP03-010_U.png",
     "name": "姫森ルーナ",
     "type": "成員",
@@ -13474,6 +13546,30 @@
     "type": "成員",
     "tag": "#JP / #5期生 / #ケモミミ / #シューター",
     "product": "PR卡",
+    "color": "綠",
+    "hp": 100,
+    "bloom": "Debut",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": null,
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_null.png"],
+      "name": "ららーいおん♪",
+      "damage": 30,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": "這個成員沒有張數限制",
+    "id": "hBP03-016"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP03-016_C_02.png",
+    "name": "獅白ぼたん",
+    "type": "成員",
+    "tag": "#JP / #5期生 / #ケモミミ / #シューター",
+    "product": "補充包「グローリー・エコー (hBP10)」",
     "color": "綠",
     "hp": 100,
     "bloom": "Debut",
@@ -17279,6 +17375,36 @@
     "id": "hBP03-073"
   },
   {
+    "image": "cardListImages/hBP10/hBP03-073_C_02.png",
+    "name": "アユンダ・リス",
+    "type": "成員",
+    "tag": "#ID / #ID1期生 / #ケモミミ / #歌",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "黃",
+    "hp": 110,
+    "bloom": "Debut",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": null,
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_null.png"],
+      "name": "こんリス",
+      "damage": 20,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": {
+      "image": ["icons/arts_null.png","icons/arts_null.png","icons/arts_null.png"],
+      "name": "ぷるぷる～",
+      "damage": 60,
+      "specialAttackImage": null,
+      "effect": "可以將這個成員的1張吶喊卡，轉移給自己的「戌神ころね」。"
+    },
+    "extra": "這個成員沒有張數限制",
+    "id": "hBP03-073"
+  },
+  {
     "image": "cardListImages/hBP03/hBP03-074_U.png",
     "name": "アユンダ・リス",
     "type": "成員",
@@ -19306,6 +19432,36 @@
     "id": "hBP04-020"
   },
   {
+    "image": "cardListImages/hBP10/hBP04-020_C_02.png",
+    "name": "儒烏風亭らでん",
+    "type": "成員",
+    "tag": "#DEV_IS / #ReGLOSS / #お酒",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "綠",
+    "hp": 110,
+    "bloom": "Debut",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": null,
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_null.png"],
+      "name": "儒烏風亭一門は前座見習い！",
+      "damage": 20,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": {
+      "image": ["icons/arts_green.png","icons/arts_null.png"],
+      "name": "儒烏風亭らでんでございます！",
+      "damage": 40,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "extra": "這個成員沒有張數限制",
+    "id": "hBP04-020"
+  },
+  {
     "image": "cardListImages/hBP04/hBP04-021_U.png",
     "name": "儒烏風亭らでん",
     "type": "成員",
@@ -19791,6 +19947,30 @@
     "type": "成員",
     "tag": "#DEV_IS / #ReGLOSS / #料理 / #語学",
     "product": "補充包「キュリアスユニバース (hBP04)」",
+    "color": "紅",
+    "hp": 100,
+    "bloom": "Debut",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": null,
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_null.png"],
+      "name": "こんりり",
+      "damage": 30,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": "這個成員沒有張數限制",
+    "id": "hBP04-032"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP04-032_C_02.png",
+    "name": "一条莉々華",
+    "type": "成員",
+    "tag": "#DEV_IS / #ReGLOSS / #料理 / #語学",
+    "product": "補充包「グローリー・エコー (hBP10)」",
     "color": "紅",
     "hp": 100,
     "bloom": "Debut",
@@ -23453,8 +23633,8 @@
     "name": "限界飯",
     "type": "支援・活動",
     "tag": "#食べ物",
-    "product": "補充包「キュリアスユニバース (hBP04)」",
-    "supportEffect": "這個回合中，自己的1位「一条莉々華」藝能需要的無色吶喊卡數量-1。「限界飯」每個回合只能使用一次。",
+    "product": ["補充包「キュリアスユニバース (hBP04)」","補充包「グローリー・エコー (hBP10)」"],
+    "supportEffect": "選擇自己的1位「一条莉々華」。這個回合中，該成員藝能需要的無色吶喊卡數量-1。「限界飯」每個回合只能使用一次。",
     "id": "hBP04-091"
   },
   {
@@ -52291,6 +52471,30 @@
     "id": "hSD11-002"
   },
   {
+    "image": "cardListImages/hBP10/hSD11-002_C_03.png",
+    "name": "虎金妃笑虎",
+    "type": "成員",
+    "tag": "#DEV_IS / #FLOW GLOW",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "黃",
+    "hp": 130,
+    "bloom": "Debut",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": null,
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_null.png"],
+      "name": "ニコたんが～来たァー！",
+      "damage": 20,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": "這個成員沒有張數限制",
+    "id": "hSD11-002"
+  },
+  {
     "image": "cardListImages/hSD11/hSD11-003_C_re.png",
     "name": "虎金妃笑虎",
     "type": "成員",
@@ -52482,6 +52686,30 @@
     "type": "成員",
     "tag": "#DEV_IS / #FLOW GLOW",
     "product": "補充包「バウンサーバウンド (hBP08)」",
+    "color": "藍",
+    "hp": 120,
+    "bloom": "Debut",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": null,
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_null.png"],
+      "name": "しゅぴしゅわー",
+      "damage": 20,
+      "specialAttackImage": null,
+      "effect": "直到下個對手回合結束，對手中心位置的1位成員交棒需要的無色吶喊卡數量+1。"
+    },
+    "art2": null,
+    "extra": "這個成員沒有張數限制",
+    "id": "hSD11-007"
+  },
+  {
+    "image": "cardListImages/hBP10/hSD11-007_C_03.png",
+    "name": "水宮枢",
+    "type": "成員",
+    "tag": "#DEV_IS / #FLOW GLOW",
+    "product": "補充包「グローリー・エコー (hBP10)」",
     "color": "藍",
     "hp": 120,
     "bloom": "Debut",
