@@ -46294,6 +46294,173 @@
     "id": "hBP09-111"
   },
   {
+    "image": "cardListImages/hBP10/hBP10-001_OSR.png",
+    "name": "獅白ぼたん",
+    "type": "主推",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "白",
+    "life": 5,
+    "stageSkill":{
+      "name": "ゲージ溜め",
+      "effect": "自己的「獅白ぼたん」在這個回合使用了第三次藝能時，從自己的牌組抽1張牌。自己的「獅白ぼたん」在這個回合使用第四次藝能時，該藝能傷害+30。"
+    },
+    "oshiSkill": {
+      "holoPower": -3,
+      "name": "ダウンボーナス",
+      "effect": "[每個回合一次]自己的「獅白ぼたん」在這個回合使用了第四個藝能並擊倒對手的成員時可以使用：如果自己的生命值在2以上，從自己的牌組抽3張牌。如果自己的生命值為1，對手的生命值-1。"
+    },
+    "spSkill": null,
+    "id": "hBP10-001"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-002_OSR.png",
+    "name": "アユンダ・リス",
+    "type": "主推",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "綠",
+    "life": 5,
+    "stageSkill":{
+      "name": "クールなアユンダ",
+      "effect": "[每個回合一次]如果自己的中心成員為「アユンダ・リス」，自己的吶喊階段結束後，再次開始吶喊階段。"
+    },
+    "oshiSkill": {
+      "holoPower": -5,
+      "name": "天真爛漫なリス",
+      "effect": "[每個回合一次]將自己存檔區所有的綠色吶喊卡、藍色吶喊卡與黃色吶喊卡發送給自己的中心成員。如果自己舞台上的吶喊卡有10張以上，這個回合中，自己舞台上所有的「アユンダ・リス」藝能傷害+50。"
+    },
+    "spSkill": null,
+    "id": "hBP10-002"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-003_OSR.png",
+    "name": "アキ・ローゼンタール",
+    "type": "主推",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紅",
+    "life": 5,
+    "stageSkill":null,
+    "oshiSkill": {
+      "holoPower": -2,
+      "name": "最強テイマー",
+      "effect": "[每個回合一次]從自己的牌組展示2張不同卡名且標示#恐竜的道具並加入手牌。將牌組重新洗牌。"
+    },
+    "spSkill": {
+      "holoPower": -3,
+      "name": "原始の洗礼",
+      "effect": "[每場比賽一次]如果自己的中心成員為2nd「アキ・ローゼンタール」，給予雙方沒帶著標示#恐竜的道具的中心成員與聯動成員100點特殊傷害。因這個效果擊倒成員，不會減少生命值。"
+    },
+    "id": "hBP10-003"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-004_OSR.png",
+    "name": "儒烏風亭らでん",
+    "type": "主推",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "藍",
+    "life": 5,
+    "stageSkill":{
+      "name": "知識あふれる文化人",
+      "effect": "比賽開始前，將自己牌組上方的10張牌放到holo能量區(一次放置1張holo能量)。"
+    },
+    "oshiSkill": {
+      "holoPower": -3,
+      "name": "今日はこれだけ覚えて帰ってください",
+      "effect": "[每個回合一次]如果自己的聯動成員標示#ReGLOSS，將1張因這個效果放到存檔區的牌加入手牌。"
+    },
+    "spSkill": null,
+    "id": "hBP10-004"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-005_OSR.png",
+    "name": "一条莉々華",
+    "type": "主推",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紫",
+    "life": 10,
+    "stageSkill":{
+      "name": "社長の一手",
+      "effect": "自己回合結束時，將自己生命區上方的1張牌放回吶喊牌組下方。如果自己的生命值在3以下，且自己的聯動成員為「一条莉々華」，不需要將牌放回吶喊牌組下方。"
+    },
+    "oshiSkill": {
+      "holoPower": -2,
+      "name": "莉々華のスペシャリテ",
+      "effect": "[每個回合一次]從自己的牌組抽3張牌。之後，如果這個回合自己沒有使用過「限界飯」，將自己的2張手牌放到存檔區。"
+    },
+    "spSkill": null,
+    "id": "hBP10-005"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-006_OSR.png",
+    "name": "鈴鳴つづり",
+    "type": "主推",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "黃",
+    "life": 5,
+    "stageSkill":null,
+    "oshiSkill": {
+      "holoPower": -2,
+      "name": "運び屋のお仕事",
+      "effect": "[每個回合一次]將對手吶喊牌組上方的2張牌發送給對手的1位成員。因這個效果每發送1張吶喊卡，從自己的牌組抽1張牌。"
+    },
+    "spSkill": {
+      "holoPower": -2,
+      "name": "お届けの報酬",
+      "effect": "[每場比賽一次]選擇對手舞台上的1位成員。該成員每有1張吶喊卡，給予該成員30點特殊傷害。"
+    },
+    "id": "hBP10-006"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-007_C.png",
+    "name": "獅白ぼたん",
+    "type": "成員",
+    "tag": "#JP / #5期生 / #ケモミミ / #シューター",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "白",
+    "hp": 120,
+    "bloom": "Debut",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": null,
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_white.png"],
+      "name": "もう一発！",
+      "damage": 10,
+      "specialAttackImage": null,
+      "effect": "[限定中心位置][每個回合一次]使用了這個藝能後，可以再次使用相同的藝能。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-007"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-008_U.png",
+    "name": "獅白ぼたん",
+    "type": "成員",
+    "tag": "#JP / #5期生 / #ケモミミ / #シューター",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "白",
+    "hp": 130,
+    "bloom": "Debut",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": {
+      "name": "ｽﾃﾝﾊﾞｰｲ",
+      "effect": "如果在自己後攻的第一個回合，從自己的牌組展示1張1st「獅白ぼたん」與1張「獅白ぼたんのアケコン」並加入手牌。將牌組重新洗牌。"
+    },
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_null.png"],
+      "name": "さすしし",
+      "damage": 10,
+      "specialAttackImage": null,
+      "effect": "可以將這個成員的1張吶喊卡轉移給自己其他的成員。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-008"
+  },
+  {
     "image": "cardListImages/hPR/hBP10-062_P.png",
     "name": "一条莉々華",
     "type": "成員",
