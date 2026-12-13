@@ -46842,6 +46842,645 @@
     "id": "hBP10-022"
   },
   {
+    "image": "cardListImages/hBP10/hBP10-023_U.png",
+    "name": "アユンダ・リス",
+    "type": "成員",
+    "tag": "#ID / #ID1期生 / #ケモミミ / #歌",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "綠",
+    "hp": 250,
+    "bloom": "1st Buzz",
+    "batonImage": ["icons/arts_null.png","icons/arts_null.png"],
+    "effectC": null,
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_green.png","icons/arts_null.png","icons/arts_null.png"],
+      "name": "United AREA 15",
+      "damage": "60+",
+      "specialAttackImage": null,
+      "effect": "將自己吶喊牌組上方的1張牌發送給自己標示#ID1期生的Buzz成員。如果這個成員的綠色吶喊卡、藍色吶喊卡與黃色吶喊卡合計有10張以上，這個藝能傷害+200。"
+    },
+    "art2": null,
+    "extra": "這個成員被擊倒時，自己的生命值-2",
+    "id": "hBP10-023"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-024_R.png",
+    "name": "アユンダ・リス",
+    "type": "成員",
+    "tag": "#ID / #ID1期生 / #ケモミミ / #歌",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "綠",
+    "hp": 150,
+    "bloom": "1st",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": null,
+    "effectB": {
+      "name": "可憐な旅人",
+      "effect": "可以將這個成員的1張吶喊卡放到存檔區：查看自己牌組上方的4張牌。展示1張「アユンダ・リス」並加入手牌。其餘依照喜歡的順序放回牌組下方。"
+    },
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_green.png","icons/arts_null.png"],
+      "name": "魔法の森まで一緒にどう？",
+      "damage": 50,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-024"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-025_U.png",
+    "name": "アユンダ・リス",
+    "type": "成員",
+    "tag": "#ID / #ID1期生 / #ケモミミ / #歌",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "綠",
+    "hp": 200,
+    "bloom": "2nd",
+    "batonImage": ["icons/arts_null.png","icons/arts_null.png"],
+    "effectC": null,
+    "effectB": {
+      "name": "見て見て、雪だるま！",
+      "effect": "可以選擇自己舞台上的1~3張吶喊卡，分配給自己的成員。"
+    },
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_green.png","icons/arts_null.png","icons/arts_null.png"],
+      "name": "冬の奇跡",
+      "damage": 140,
+      "specialAttackImage": "icons/tokkou_50_yellow.png",
+      "effect": "如果這個成員有綠色吶喊卡、藍色吶喊卡與黃色吶喊卡，從自己的牌組抽2張牌。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-025"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-026_RR.png",
+    "name": "アユンダ・リス",
+    "type": "成員",
+    "tag": "#ID / #ID1期生 / #ケモミミ / #歌",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "綠",
+    "hp": 200,
+    "bloom": "2nd",
+    "batonImage": ["icons/arts_null.png","icons/arts_null.png"],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "The Rise of the NUT Warrior",
+      "effect": "如果自己吶喊牌組的張數為0，這個成員的藝能傷害不會被減少。"
+    },
+    "art1": {
+      "image": ["icons/arts_green.png","icons/arts_green.png","icons/arts_blue.png","icons/arts_blue.png","icons/arts_yellow.png","icons/arts_yellow.png"],
+      "name": "エールの導き",
+      "damage": 240,
+      "specialAttackImage": "icons/tokkou_50_blue.png",
+      "effect": "[限定中心位置]將這個成員的所有吶喊卡放到存檔區。從自己的牌組抽2張牌，將自己牌組上方的2張牌放到holo能量區。將自己存檔區的2張吶喊卡發送給1位標示#ID1期生的成員。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-026"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-027_U.png",
+    "name": "白銀ノエル",
+    "type": "成員",
+    "tag": "#JP / #3期生 / #お酒",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "綠",
+    "hp": 210,
+    "bloom": "2nd",
+    "batonImage": ["icons/arts_null.png","icons/arts_null.png"],
+    "effectC": null,
+    "effectB": {
+      "name": "団長と過ごす甘いひととき",
+      "effect": "可以將自己的1~2張holo能量放到存檔區：每將1張holo能量放到存檔區，從自己的牌組展示1張「牛丼」並加入手牌。將牌組重新洗牌。"
+    },
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_green.png","icons/arts_null.png"],
+      "name": "みんなにはナイショだよ",
+      "damage": "100+",
+      "specialAttackImage": "icons/tokkou_50_yellow.png",
+      "effect": "如果這個回合自己有使用過「牛丼」，這個藝能傷害+60。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-027"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-028_C.png",
+    "name": "姫森ルーナ",
+    "type": "成員",
+    "tag": "#JP / #4期生 / #ベイビー",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "綠",
+    "hp": 120,
+    "bloom": "Debut",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": {
+      "name": "これあげるのらね",
+      "effect": "如果自己的主推為「姫森ルーナ」，可以將自己存檔區1張卡名包含「パソコン」的物品返回手牌。"
+    },
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_null.png"],
+      "name": "等価交換なのら～",
+      "damage": 20,
+      "specialAttackImage": null,
+      "effect": "如果自己的存檔區有卡名包含「パソコン」的物品，從自己的牌組抽1張牌。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-028"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-029_R.png",
+    "name": "姫森ルーナ",
+    "type": "成員",
+    "tag": "#JP / #4期生 / #ベイビー",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "綠",
+    "hp": 160,
+    "bloom": "1st",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": null,
+    "effectB": {
+      "name": "姫を守る騎士たち",
+      "effect": "可以將自己舞台上的1張「ルーナイト」放到存檔區：從自己的牌組展示1張卡名包含「パソコン」的物品並加入手牌。將牌組重新洗牌。"
+    },
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_green.png","icons/arts_null.png"],
+      "name": "うむ、くるしゅうないぞ！",
+      "damage": 40,
+      "specialAttackImage": null,
+      "effect": "如果自己的成員帶有粉絲，將自己吶喊牌組上方的1張牌發送給自己的成員。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-029"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-030_RR.png",
+    "name": "姫森ルーナ",
+    "type": "成員",
+    "tag": "#JP / #4期生 / #ベイビー",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "綠",
+    "hp": 190,
+    "bloom": "2nd",
+    "batonImage": ["icons/arts_null.png","icons/arts_null.png"],
+    "effectC": {
+      "name": "ルーナイトに捧ぐ演奏",
+      "effect": "如果自己的主推為「姫森ルーナ」，可以選擇自己存檔區的1~2張「ルーナイト」，分配給自己的「姫森ルーナ」。"
+    },
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_green.png","icons/arts_null.png"],
+      "name": "姫は強きパソコンを所望する",
+      "damage": "100+",
+      "specialAttackImage": "icons/tokkou_50_yellow.png",
+      "effect": "可以將自己手牌1~2張卡名包含「パソコン」的物品放到存檔區：每將1張物品放到存檔區，這個藝能傷害+50。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-030"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-031_R.png",
+    "name": "セシリア・イマーグリーン",
+    "type": "成員",
+    "tag": "#EN / #Justice / #語学",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "綠",
+    "hp": 150,
+    "bloom": "1st",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": null,
+    "effectB": {
+      "name": "微睡みのトラウム",
+      "effect": "如果自己的主推為「セシリア・イマーグリーン」，將這個成員改為休息狀態，查看自己牌組上方的2張牌。將其中的1張牌加入手牌。其餘放回牌組下方。"
+    },
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_green.png","icons/arts_null.png","icons/arts_null.png"],
+      "name": "古き時代より目覚めし者",
+      "damage": 90,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-031"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-032_R.png",
+    "name": "輪堂千速",
+    "type": "成員",
+    "tag": "#DEV_IS / #FLOW GLOW",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "綠",
+    "hp": 240,
+    "bloom": "1st Buzz",
+    "batonImage": ["icons/arts_null.png","icons/arts_null.png"],
+    "effectC": null,
+    "effectB": {
+      "name": "FLOW GLOWとしての本懐",
+      "effect": "選擇這個回合放到舞台上的1位標示#FLOW GLOW的Debut成員。如果自己標示#FLOW GLOW的成員在上個對手回合中被擊倒，可以使用自己手牌的成員將剛才選擇的成員進行綻放。"
+    },
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_green.png","icons/arts_green.png"],
+      "name": "みんな、飛ばしていくよ！",
+      "damage": 60,
+      "specialAttackImage": null,
+      "effect": "將自己吶喊牌組上方的1張牌發送給這個回合綻放過且標示#FLOW GLOW的成員。"
+    },
+    "art2": null,
+    "extra": "這個成員被擊倒時，自己的生命值-2",
+    "id": "hBP10-032"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-033_C.png",
+    "name": "アキ・ローゼンタール",
+    "type": "成員",
+    "tag": "#JP / #1期生 / #ハーフエルフ / #お酒",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紅",
+    "hp": 130,
+    "bloom": "Debut",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "恐竜愛",
+      "effect": "[限定聯動位置]對手回合中，這個成員被擊倒時，如果自己的中心成員帶著標示#恐竜的道具，自己受到的生命值傷害-1。"
+    },
+    "art1": {
+      "image": ["icons/arts_null.png"],
+      "name": "サバイバルの始まり",
+      "damage": 20,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-033"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-034_U.png",
+    "name": "アキ・ローゼンタール",
+    "type": "成員",
+    "tag": "#JP / #1期生 / #ハーフエルフ / #お酒",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紅",
+    "hp": 120,
+    "bloom": "Debut",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": {
+      "name": "にもパン",
+      "effect": "如果在自己後攻的第一個回合，從自己的牌組展示1張2nd「アキ・ローゼンタール」與1張道具並加入手牌。將牌組重新洗牌。"
+    },
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_null.png"],
+      "name": "癒し系ハーフエルフ",
+      "damage": 20,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-034"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-035_C.png",
+    "name": "アキ・ローゼンタール",
+    "type": "成員",
+    "tag": "#JP / #1期生 / #ハーフエルフ / #お酒",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紅",
+    "hp": 180,
+    "bloom": "1st",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": null,
+    "effectB": {
+      "name": "もっと心のくすぐったい部分から仲良くなりたいな",
+      "effect": "如果自己舞台上的成員在3位以下，從自己的牌組將1張標示#1期生的Debut成員放到舞台上。將牌組重新洗牌。"
+    },
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_red.png"],
+      "name": "めげない！しょげない！諦めない！",
+      "damage": 40,
+      "specialAttackImage": null,
+      "effect": "將自己的1張手牌放到存檔區，從自己的牌組抽1張牌。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-035"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-036_U.png",
+    "name": "アキ・ローゼンタール",
+    "type": "成員",
+    "tag": "#JP / #1期生 / #ハーフエルフ / #お酒",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紅",
+    "hp": 150,
+    "bloom": "1st",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "熟練のサバイバル術",
+      "effect": "[限定聯動位置]如果自己的中心成員帶著標示#恐竜的道具，對手成員的藝能只能選擇自己的中心成員為對象。"
+    },
+    "art1": {
+      "image": ["icons/arts_red.png","icons/arts_null.png"],
+      "name": "頼もしき相棒",
+      "damage": 50,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-036"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-037_R.png",
+    "name": "アキ・ローゼンタール",
+    "type": "成員",
+    "tag": "#JP / #1期生 / #ハーフエルフ / #お酒",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紅",
+    "hp": 230,
+    "bloom": "1st Buzz",
+    "batonImage": ["icons/arts_null.png","icons/arts_null.png"],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "備えは万全",
+      "effect": "[限定舞台後方]如果自己舞台上的「アキ・ローゼンタール」有3位以上，對手的表演階段中，自己的生命值不會受到對手的效果影響而減少。"
+    },
+    "art1": {
+      "image": ["icons/arts_red.png","icons/arts_red.png"],
+      "name": "全ロス回避",
+      "damage": 50,
+      "specialAttackImage": null,
+      "effect": "將自己存檔區的1張「アキ・ローゼンタール」返回手牌。"
+    },
+    "art2": null,
+    "extra": "這個成員被擊倒時，自己的生命值-2",
+    "id": "hBP10-037"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-038_U.png",
+    "name": "アキ・ローゼンタール",
+    "type": "成員",
+    "tag": "#JP / #1期生 / #ハーフエルフ / #お酒",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紅",
+    "hp": 200,
+    "bloom": "2nd",
+    "batonImage": ["icons/arts_null.png","icons/arts_null.png"],
+    "effectC": {
+      "name": "神加護",
+      "effect": "自己帶著標示#恐竜的道具的所有「アキ・ローゼンタール」HP回復30點。"
+    },
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_red.png","icons/arts_null.png"],
+      "name": "テイムがうまくいきますように",
+      "damage": "100+",
+      "specialAttackImage": "icons/tokkou_50_purple.png",
+      "effect": "如果自己的成員帶著標示#恐竜的道具，這個藝能傷害+40。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-038"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-039_RR.png",
+    "name": "アキ・ローゼンタール",
+    "type": "成員",
+    "tag": "#JP / #1期生 / #ハーフエルフ / #お酒",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紅",
+    "hp": 200,
+    "bloom": "2nd",
+    "batonImage": ["icons/arts_null.png","icons/arts_null.png","icons/arts_null.png"],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "テイムの名手",
+      "effect": "這個成員不會受到Buzz成員的藝能傷害。"
+    },
+    "art1": {
+      "image": ["icons/arts_red.png","icons/arts_red.png","icons/arts_null.png"],
+      "name": "恐竜ちゃんたち、やっちゃって！",
+      "damage": 170,
+      "specialAttackImage": "icons/tokkou_50_green.png",
+      "effect": "[限定中心位置]如果這個成員帶有「ティラノサウルス」，給予對手的中心成員與聯動成員50點特殊傷害。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-039"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-040_R.png",
+    "name": "さくらみこ",
+    "type": "成員",
+    "tag": "#JP / #0期生 / #ベイビー",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紅",
+    "hp": 180,
+    "bloom": "1st",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": null,
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_red.png","icons/arts_null.png"],
+      "name": "これがみことみんなの絆にぇ！",
+      "damage": 40,
+      "specialAttackImage": null,
+      "effect": "從自己的牌組展示「金時」、「マグチ」、「みこだにぇー」與「35P」合計2張並加入手牌。將牌組重新洗牌。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-040"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-041_U.png",
+    "name": "カエラ・コヴァルスキア",
+    "type": "成員",
+    "tag": "#ID / #ID3期生",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紅",
+    "hp": 170,
+    "bloom": "1st",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": {
+      "name": "holoh3ro集合！",
+      "effect": "查看自己牌組上方的3張牌。展示1張標示#ID3期生的成員並加入手牌。其餘依照喜歡的順序放回牌組下方。"
+    },
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_null.png"],
+      "name": "Kaela is COOL",
+      "damage": 30,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-041"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-042_R.png",
+    "name": "モココ・アビスガード",
+    "type": "成員",
+    "tag": "#EN / #Advent / #ケモミミ",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紅",
+    "hp": 190,
+    "bloom": "2nd",
+    "batonImage": ["icons/arts_null.png","icons/arts_null.png"],
+    "effectC": null,
+    "effectB": {
+      "name": "モココたちはいつも一緒！",
+      "effect": "將自己存檔區1~2張與自己的主推相同卡名且標示#Advent的成員返回手牌。"
+    },
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_null.png","icons/arts_null.png"],
+      "name": "シンクロドロー",
+      "damage": 120,
+      "specialAttackImage": "icons/tokkou_50_green.png",
+      "effect": "如果自己的中心成員與自己的主推相同卡名，從自己的牌組抽1張牌。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-042"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-043_C.png",
+    "name": "百灯キョーコ",
+    "type": "成員",
+    "tag": "#アソビ★まわり隊！",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紅",
+    "hp": 110,
+    "bloom": "Debut",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": {
+      "name": "考えてるヒマなんてない！",
+      "effect": "如果自己舞台上的吶喊卡有2張以上，從自己的牌組抽1張牌。"
+    },
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_red.png"],
+      "name": "ポリス出勤！",
+      "damage": 30,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-043"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-044_R.png",
+    "name": "百灯キョーコ",
+    "type": "成員",
+    "tag": "#アソビ★まわり隊！",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紅",
+    "hp": 180,
+    "bloom": "1st",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "休憩もそろそろ終わりかな",
+      "effect": "[限定中心位置][每個回合一次]這個成員受到了藝能傷害時，可以將自己吶喊牌組上方的1張牌發送給自己標示#アソビ★まわり隊！的後台成員。"
+    },
+    "art1": {
+      "image": ["icons/arts_red.png","icons/arts_null.png"],
+      "name": "情熱チャージ完了",
+      "damage": 50,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-044"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-045_RR.png",
+    "name": "百灯キョーコ",
+    "type": "成員",
+    "tag": "#アソビ★まわり隊！",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紅",
+    "hp": 190,
+    "bloom": "2nd",
+    "batonImage": ["icons/arts_null.png","icons/arts_null.png"],
+    "effectC": null,
+    "effectB": {
+      "name": "お困りごとは解決あるのみ",
+      "effect": "如果自己的主推為「百灯キョーコ」，可以將自己存檔區的1~2張吶喊卡發送給這個成員。"
+    },
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_red.png","icons/arts_red.png","icons/arts_null.png","icons/arts_null.png"],
+      "name": "ほとばしる情熱",
+      "damage": 150,
+      "specialAttackImage": "icons/tokkou_50_purple.png",
+      "effect": "從自己的牌組抽牌，直到手牌張數與自己舞台上的吶喊卡張數相同。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-045"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-046_C.png",
+    "name": "儒烏風亭らでん",
+    "type": "成員",
+    "tag": "#DEV_IS / #ReGLOSS / #お酒",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "藍",
+    "hp": 130,
+    "bloom": "Debut",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": null,
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_blue.png"],
+      "name": "仲良くやろうじゃありませんか",
+      "damage": 20,
+      "specialAttackImage": null,
+      "effect": "可以將自己的1張holo能量放到存檔區：從自己的牌組將2張標示#ReGLOSS的Debut成員放到舞台上。將牌組重新洗牌。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-046"
+  },
+  {
     "image": "cardListImages/hPR/hBP10-062_P.png",
     "name": "一条莉々華",
     "type": "成員",
