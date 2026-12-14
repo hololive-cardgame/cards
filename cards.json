@@ -47962,7 +47962,7 @@
     "effectB": null,
     "effectG": null,
     "art1": {
-      "image": ["icons/arts_purple.png],
+      "image": ["icons/arts_purple.png"],
       "name": "いいこと思いついた！！",
       "damage": 30,
       "specialAttackImage": null,
