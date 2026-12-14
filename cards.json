@@ -7504,7 +7504,7 @@
     "spSkill": {
       "holoPower": -2,
       "name": "出航～！",
-      "effect": "[每場比賽一次]每有1張與自己的中心成員「宝鐘マリン」重疊的成員，給予對手的中心成員或聯動成員50點特殊傷害。"
+      "effect": "[每場比賽一次]每有1張與自己中心成員「宝鐘マリン」重疊的成員，給予對手的中心成員或聯動成員50點特殊傷害。"
     },
     "id": "hBP02-003"
   },
@@ -7523,7 +7523,7 @@
     "spSkill": {
       "holoPower": -2,
       "name": "出航～！",
-      "effect": "[每場比賽一次]每有1張與自己的中心成員「宝鐘マリン」重疊的成員，給予對手的中心成員或聯動成員50點特殊傷害。"
+      "effect": "[每場比賽一次]每有1張與自己中心成員「宝鐘マリン」重疊的成員，給予對手的中心成員或聯動成員50點特殊傷害。"
     },
     "id": "hBP02-003"
   },
@@ -7542,7 +7542,7 @@
     "spSkill": {
       "holoPower": -2,
       "name": "出航～！",
-      "effect": "[每場比賽一次]每有1張與自己的中心成員「宝鐘マリン」重疊的成員，給予對手的中心成員或聯動成員50點特殊傷害。"
+      "effect": "[每場比賽一次]每有1張與自己中心成員「宝鐘マリン」重疊的成員，給予對手的中心成員或聯動成員50點特殊傷害。"
     },
     "id": "hBP02-003"
   },
@@ -48267,6 +48267,438 @@
     "id": "hBP10-074"
   },
   {
+    "image": "cardListImages/hBP10/hBP10-075_U.png",
+    "name": "鈴鳴つづり",
+    "type": "成員",
+    "tag": "#アソビ★まわり隊！",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "黃",
+    "hp": 130,
+    "bloom": "1st",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": null,
+    "effectB": {
+      "name": "どんどん届けちゃいますよ？",
+      "effect": "可以將對手吶喊牌組上方的1張牌發送給對手的成員：給予因這個效果附加吶喊卡的成員30點特殊傷害。「どんどん届けちゃいますよ？」每個回合只能使用一次。"
+    },
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_yellow.png","icons/arts_null.png"],
+      "name": "お届け先（ターゲット）はあなた",
+      "damage": "40+",
+      "specialAttackImage": null,
+      "effect": "如果對手舞台上的吶喊卡有5張以上，這個藝能傷害+30。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-075"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-076_R.png",
+    "name": "鈴鳴つづり",
+    "type": "成員",
+    "tag": "#アソビ★まわり隊！",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "黃",
+    "hp": 250,
+    "bloom": "1st Buzz",
+    "batonImage": ["icons/arts_null.png","icons/arts_null.png"],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "ヤギの郵便屋さん",
+      "effect": "對手的表演階段結束時，如果自己舞台上的吶喊卡數量比對手少，將自己存檔區的1張吶喊卡發送給這個成員。"
+    },
+    "art1": {
+      "image": ["icons/arts_yellow.png","icons/arts_null.png"],
+      "name": "お届け物は丁寧にっ…！？",
+      "damage": 50,
+      "specialAttackImage": null,
+      "effect": "查看自己牌組上方的4張牌。展示1張「鈴鳴つづり」並加入手牌。其餘依照喜歡的順序放回牌組下方。"
+    },
+    "art2": null,
+    "extra": "這個成員被擊倒時，自己的生命值-2",
+    "id": "hBP10-076"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-077_U.png",
+    "name": "鈴鳴つづり",
+    "type": "成員",
+    "tag": "#アソビ★まわり隊！",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "黃",
+    "hp": 200,
+    "bloom": "2nd",
+    "batonImage": ["icons/arts_null.png","icons/arts_null.png"],
+    "effectC": {
+      "name": "最高のアソビを求めて",
+      "effect": "將對手存檔區的1~3張吶喊卡發送給對手的1位成員。"
+    },
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_yellow.png"],
+      "name": "よしよししてあげます",
+      "damage": "60+",
+      "specialAttackImage": "icons/tokkou_50_white.png",
+      "effect": "如果自己舞台上的吶喊卡數量比對手少，選擇自己舞台上的1位成員。這個回合中，該成員的藝能傷害+30。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-077"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-078_RR.png",
+    "name": "鈴鳴つづり",
+    "type": "成員",
+    "tag": "#アソビ★まわり隊！",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "黃",
+    "hp": 200,
+    "bloom": "2nd",
+    "batonImage": ["icons/arts_null.png","icons/arts_null.png"],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "暗躍する運び屋",
+      "effect": "[限定中心位置]對手回合中，如果自己舞台上的吶喊卡數量比對手少，這個成員受到的藝能傷害-20。"
+    },
+    "art1": {
+      "image": ["icons/arts_yellow.png","icons/arts_yellow.png"],
+      "name": "「よしよし」担当",
+      "damage": "110+",
+      "specialAttackImage": "icons/tokkou_50_blue.png",
+      "effect": "如果對手舞台上的吶喊卡有5張以上，這個藝能傷害+50。如果對手舞台上的吶喊卡有7張以上，則這個藝能傷害+80。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-078"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-079_U.png",
+    "name": "雪花ラミィ",
+    "type": "成員",
+    "tag": "#JP / #5期生 / #ハーフエルフ / #お酒",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "黃",
+    "hp": 170,
+    "bloom": "1st",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "酒は百薬の長",
+      "effect": "[限定聯動位置][每個回合一次]自己回合中，自己標示#ラミィのお酒的支援卡被放到存檔區時，從自己的牌組抽1張牌。"
+    },
+    "art1": {
+      "image": ["icons/arts_yellow.png"],
+      "name": "酔えば酔うほど強くなる",
+      "damage": "10+",
+      "specialAttackImage": null,
+      "effect": "如果自己的存檔區有5張以上標示#ラミィのお酒的支援卡，這個藝能傷害+50。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-079"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-080_R.png",
+    "name": "ジジ・ムリン",
+    "type": "成員",
+    "tag": "#EN / #Justice",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "黃",
+    "hp": 190,
+    "bloom": "2nd",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "パズルゴッド",
+      "effect": "[每個回合一次]可以將1張與自己「ジジ・ムリン」重疊的成員放到存檔區：將自己的1位「ジジ・ムリン」改為活動狀態。"
+    },
+    "art1": {
+      "image": ["icons/arts_yellow.png"],
+      "name": "グレムリンイリュージョン",
+      "damage": 50,
+      "specialAttackImage": "icons/tokkou_50_blue.png",
+      "effect": "如果與這個成員重疊的成員為0張，給予對手的聯動成員或1位後台成員30點特殊傷害。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-080"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-081_R.png",
+    "name": "音乃瀬奏",
+    "type": "成員",
+    "tag": "#DEV_IS / #ReGLOSS / #歌",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "黃",
+    "hp": 190,
+    "bloom": "2nd",
+    "batonImage": ["icons/arts_null.png","icons/arts_null.png"],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "ﾎﾎｯ",
+      "effect": "[限定聯動位置]這個成員擊倒對手的成員時，如果自己的主推為「音乃瀬奏」，將這個成員移動到舞台後方。"
+    },
+    "art1": {
+      "image": ["icons/arts_yellow.png","icons/arts_yellow.png","icons/arts_yellow.png"],
+      "name": "おまえら、見たか！",
+      "damage": "100+",
+      "specialAttackImage": "icons/tokkou_50_blue.png",
+      "effect": "如果自己舞台上的吶喊卡數量比對手多，這個藝能傷害+50。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-081"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-082_C.png",
+    "name": "虎金妃笑虎",
+    "type": "成員",
+    "tag": "#DEV_IS / #FLOW GLOW",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "黃",
+    "hp": 120,
+    "bloom": "Debut",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": {
+      "name": "虎と繋がりたい",
+      "effect": "如果自己的主推為「虎金妃笑虎」，可以將自己吶喊牌組上方的1張牌放到存檔區：從自己的牌組抽1張牌。"
+    },
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_null.png"],
+      "name": "虎のいる生活",
+      "damage": 30,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-082"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-083_R.png",
+    "name": "虎金妃笑虎",
+    "type": "成員",
+    "tag": "#DEV_IS / #FLOW GLOW",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "黃",
+    "hp": 250,
+    "bloom": "1st Buzz",
+    "batonImage": ["icons/arts_null.png","icons/arts_null.png"],
+    "effectC": null,
+    "effectB": {
+      "name": "仲間たちに笑顔を",
+      "effect": "可以選擇自己舞台上的1~2張吶喊卡，分配給這個成員以外標示#FLOW GLOW的成員。"
+    },
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_yellow.png","icons/arts_yellow.png"],
+      "name": "笑いに捧げた人生",
+      "damage": 50,
+      "specialAttackImage": null,
+      "effect": "可以將這個成員的2張吶喊卡放到存檔區：從自己的牌組抽2張牌。"
+    },
+    "art2": null,
+    "extra": "這個成員被擊倒時，自己的生命值-2",
+    "id": "hBP10-083"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-084_RR.png",
+    "name": "虎金妃笑虎",
+    "type": "成員",
+    "tag": "#DEV_IS / #FLOW GLOW",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "黃",
+    "hp": 190,
+    "bloom": "2nd",
+    "batonImage": ["icons/arts_null.png","icons/arts_null.png"],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "自分を虎だと思ってる成人女性",
+      "effect": "自己的表演階段中，自己中心成員「虎金妃笑虎」的所有黃色吶喊卡視為2張。"
+    },
+    "art1": {
+      "image": ["icons/arts_yellow.png","icons/arts_yellow.png","icons/arts_yellow.png"],
+      "name": "研ぎ澄まされるセンス",
+      "damage": 140,
+      "specialAttackImage": "icons/tokkou_50_blue.png",
+      "effect": null
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-084"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-085_C.png",
+    "name": "バトルパソコン",
+    "type": "支援・物品",
+    "tag": null,
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "supportEffect": "擲1次骰子。如果為1，從自己的牌組展示1張1st成員並加入手牌。如果為1以外，從自己的牌組展示1張持有特殊規則的Debut成員並加入手牌。將牌組重新洗牌。",
+    "id": "hBP10-085"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-086_B_U.png",
+    "name": "アユンダモード",
+    "type": "支援・活動",
+    "tag": null,
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "supportEffect": "自己的主推為「アユンダ・リス」才能使用。\n\n選擇以下一個效果使用。\n\n■選擇對手存檔區1張吶喊卡以外的牌。將該牌放回對手牌組下方。\n■對手將自身舞台上的1張道具放到存檔區。\n\n「アユンダモード」每個回合只能使用一次。",
+    "id": "hBP10-086"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-087_C.png",
+    "name": "言えぬ",
+    "type": "支援・活動",
+    "tag": null,
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "supportEffect": "選擇自己存檔區的1~2張粉絲，分配給自己的成員。之後，如果自己舞台上的粉絲有3張以上，給予對手的中心成員50點特殊傷害。\n\nLIMITED：每個回合只能使用一張。",
+    "id": "hBP10-087"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-088_U.png",
+    "name": "お届け先（ターゲット）は――あなた、ですねっ？",
+    "type": "支援・活動",
+    "tag": null,
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "supportEffect": "自己舞台上的所有成員都標示#アソビ★まわり隊！才能使用。\n\n從自己的牌組抽2張牌。如果自己舞台上的吶喊卡數量比對手少，給予對手的1位成員20點特殊傷害。\n\nLIMITED：每個回合只能使用一張。",
+    "id": "hBP10-088"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-089_C.png",
+    "name": "皆勤賞",
+    "type": "支援・活動",
+    "tag": null,
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "supportEffect": "選擇自己舞台上的1位成員。這個回合中，該成員的藝能傷害+20。之後，如果相同卡名的Debut、1st與2nd成員在自己的舞台上，從自己的牌組抽2張牌。\n\nLIMITED：每個回合只能使用一張。",
+    "id": "hBP10-089"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-090_C.png",
+    "name": "狐族密会",
+    "type": "支援・活動",
+    "tag": null,
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "supportEffect": "從自己的牌組抽2張牌。之後，查看自己牌組上方的5張牌。展示1張吉祥物與1張粉絲並加入手牌。其餘依照喜歡的順序放回牌組下方。\n\nLIMITED：每個回合只能使用一張。",
+    "id": "hBP10-090"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-091_C.png",
+    "name": "月曜日ちゃん",
+    "type": "支援・活動",
+    "tag": null,
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "supportEffect": "自己的主推為「音乃瀬奏」才能使用。\n\n這個回合中，自己舞台上所有的「音乃瀬奏」藝能傷害+20。之後，選擇自己存檔區的1~3張吶喊卡，分配給自己的「音乃瀬奏」。因這個效果每使1位成員獲得吶喊卡，從自己的牌組抽1張牌。\n\nLIMITED：每個回合只能使用一張。",
+    "id": "hBP10-091"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-092_U.png",
+    "name": "獅白杯",
+    "type": "支援・活動",
+    "tag": null,
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "supportEffect": "自己的主推為「獅白ぼたん」才能使用。\n\n這個回合中，自己舞台上所有的「獅白ぼたん」藝能傷害+20，自己舞台上的「獅白ぼたん」使用藝能傷害擊倒對手的中心成員時，對手要選擇自身的1位後台成員。將該成員與對手的中心成員進行替換。\n\nLIMITED：每個回合只能使用一張。",
+    "id": "hBP10-092"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-093_U.png",
+    "name": "儒烏風亭らでんの博物館巡り",
+    "type": "支援・活動",
+    "tag": "#文化",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "supportEffect": "自己的主推為「儒烏風亭らでん」才能使用。\n\n從自己的牌組抽2張牌，將1張手牌放到holo能量區。之後，如果自己的存檔區有3張以上標示#文化的支援卡，將自己吶喊牌組上方的1張牌發送給自己標示#ReGLOSS的成員。\n\nLIMITED：每個回合只能使用一張。",
+    "id": "hBP10-093"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-094_C.png",
+    "name": "儒烏風亭らでんの美術館巡り",
+    "type": "支援・活動",
+    "tag": "#文化",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "supportEffect": "自己的主推為「儒烏風亭らでん」才能使用。\n\n將自己牌組上方的1張牌放到holo能量區。\n「儒烏風亭らでんの美術館巡り」每個回合只能使用一次。",
+    "id": "hBP10-094"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-095_C.png",
+    "name": "チキン温め会場",
+    "type": "支援・活動",
+    "tag": null,
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "supportEffect": "自己的成員在上個對手回合中被擊倒才能使用。\n\n選擇自己的中心成員。下個對手的表演階段開始時，如果自己有聯動成員，將剛才選擇的成員改為休息狀態並移動到舞台後方。下個自己的重置階段，該成員不能改為活動狀態。\n\nLIMITED：每個回合只能使用一張。",
+    "id": "hBP10-095"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-096_C.png",
+    "name": "貯金箱籠城ASMR",
+    "type": "支援・活動",
+    "tag": null,
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "supportEffect": "自己的主推為「アユンダ・リス」才能使用。\n\n從自己的牌組抽4張牌。下個自己的表演階段開始時，將自己的2張手牌放到存檔區。\n\nLIMITED：每個回合只能使用一張。",
+    "id": "hBP10-096"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-097_U.png",
+    "name": "莉々華が作ったご飯食べられるよね？",
+    "type": "支援・活動",
+    "tag": null,
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "supportEffect": "選擇自己舞台上的1位「一条莉々華」。這個回合中，該成員的藝能傷害+10。之後，如果自己存檔區的「限界飯」有3張以上，將自己存檔區的1張吶喊卡發送給自己的「一条莉々華」。\n「莉々華が作ったご飯食べられるよね？」每個回合只能使用一次。",
+    "id": "hBP10-097"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-098_C.png",
+    "name": "Ririka's Kitchen",
+    "type": "支援・活動",
+    "tag": null,
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "supportEffect": "自己的主推為「一条莉々華」，且自己的生命值比初始生命值減少7點以上才能使用。\n\n對手將自身holo能量區上方的2張牌放到存檔區。之後，將自己牌組上方的2張牌放到holo能量區。\n\nLIMITED：每個回合只能使用一張。",
+    "id": "hBP10-098"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-099_C.png",
+    "name": "獅白ぼたんのアケコン",
+    "type": "支援・道具",
+    "tag": null,
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "supportEffect": "帶有這個道具的「獅白ぼたん」藝能傷害+20。\n\n對手回合中，帶有這個道具的成員被擊倒時，可以將自己的1張手牌放到存檔區：將這個道具返回手牌。\n\n每位成員只能帶有1張道具。",
+    "id": "hBP10-099"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-100_C.png",
+    "name": "ティラノサウルス",
+    "type": "支援・道具",
+    "tag": "#恐竜",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "supportEffect": "◆附加給2nd「アキ・ローゼンタール」有追加效果\n■這個成員的HP+300。\n■自己有聯動成員才能使用這個成員的藝能。\n■這個成員被擊倒時，自己的生命值-2。\n\n每位成員只能帶有1張道具。",
+    "id": "hBP10-100"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-101_U.png",
+    "name": "プテラノドン",
+    "type": "支援・道具",
+    "tag": "#恐竜",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "supportEffect": "◆附加給「アキ・ローゼンタール」有追加效果\n■這個成員聯動時，查看自己牌組上方的4張牌。展示1張「アキ・ローゼンタール」並加入手牌。其餘依照喜歡的順序放回牌組下方。\n■這個成員被擊倒時，將附加給這個成員的1張「プテラノドン」放回牌組下方。\n\n每位成員只能帶有1張道具。",
+    "id": "hBP10-101"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-102_C.png",
+    "name": "鈴鳴つづりのライフル",
+    "type": "支援・道具",
+    "tag": null,
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "supportEffect": "帶有這個道具的「鈴鳴つづり」藝能傷害+10。\n\n◆附加給1st以上的「鈴鳴つづり」有追加效果\n■這個成員使用了藝能時，給予對手1位持有3張以上吶喊卡的成員20點特殊傷害。\n\n每位成員只能帶有1張道具。",
+    "id": "hBP10-102"
+  },
+  {
     "image": "cardListImages/hEB01/hEB01-001_OSR.png",
     "name": "ときのそら",
     "type": "主推",
@@ -55625,7 +56057,7 @@
     "effectB": null,
     "effectG": {
       "name": "再起のストレングス",
-      "effect": "[每個回合一次]自己的主要階段，可以將1張與自己的「ジジ・ムリン」重疊的成員放到存檔區：將自己吶喊牌組上方的1張牌發送給這個成員。"
+      "effect": "[每個回合一次]自己的主要階段，可以將1張與自己「ジジ・ムリン」重疊的成員放到存檔區：將自己吶喊牌組上方的1張牌發送給這個成員。"
     },
     "art1": {
       "image": ["icons/arts_yellow.png","icons/arts_null.png","icons/arts_null.png","icons/arts_null.png"],
@@ -55652,7 +56084,7 @@
     "effectB": null,
     "effectG": {
       "name": "再起のストレングス",
-      "effect": "[每個回合一次]自己的主要階段，可以將1張與自己的「ジジ・ムリン」重疊的成員放到存檔區：將自己吶喊牌組上方的1張牌發送給這個成員。"
+      "effect": "[每個回合一次]自己的主要階段，可以將1張與自己「ジジ・ムリン」重疊的成員放到存檔區：將自己吶喊牌組上方的1張牌發送給這個成員。"
     },
     "art1": {
       "image": ["icons/arts_yellow.png","icons/arts_null.png","icons/arts_null.png","icons/arts_null.png"],
