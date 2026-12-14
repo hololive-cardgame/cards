@@ -47481,6 +47481,444 @@
     "id": "hBP10-046"
   },
   {
+    "image": "cardListImages/hBP10/hBP10-047_U.png",
+    "name": "儒烏風亭らでん",
+    "type": "成員",
+    "tag": "#DEV_IS / #ReGLOSS / #お酒",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "藍",
+    "hp": 120,
+    "bloom": "Debut",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": {
+      "name": "さて、お立ち会い",
+      "effect": "查看自己的holo能量區。展示1張標示#文化的支援卡並加入手牌。將holo能量區重新洗牌。如果在自己後攻的第一個回合，從自己的牌組抽1張牌。"
+    },
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_null.png"],
+      "name": "解説開始",
+      "damage": 20,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-047"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-048_C.png",
+    "name": "儒烏風亭らでん",
+    "type": "成員",
+    "tag": "#DEV_IS / #ReGLOSS / #お酒",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "藍",
+    "hp": 170,
+    "bloom": "1st",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": {
+      "name": "小粋なおすそわけ",
+      "effect": "可以將自己的1張holo能量放到存檔區：將自己吶喊牌組上方的1張牌發送給自己標示#ReGLOSS的成員。"
+    },
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_blue.png"],
+      "name": "風流な返礼",
+      "damage": 30,
+      "specialAttackImage": null,
+      "effect": "可以將自己存檔區的1張吶喊卡發送給自己標示#ReGLOSS的成員。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-048"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-049_U.png",
+    "name": "儒烏風亭らでん",
+    "type": "成員",
+    "tag": "#DEV_IS / #ReGLOSS / #お酒",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "藍",
+    "hp": 160,
+    "bloom": "1st",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "伝統の申し子",
+      "effect": "如果自己的存檔區有3張以上標示#文化的支援卡，這個成員的HP+30。"
+    },
+    "art1": {
+      "image": ["icons/arts_blue.png","icons/arts_null.png"],
+      "name": "革新の体現者",
+      "damage": 40,
+      "specialAttackImage": null,
+      "effect": "如果自己的存檔區有3張以上標示#文化的支援卡，給予對手的1位成員30點特殊傷害。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-049"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-050_R.png",
+    "name": "儒烏風亭らでん",
+    "type": "成員",
+    "tag": "#DEV_IS / #ReGLOSS / #お酒",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "藍",
+    "hp": 130,
+    "bloom": "1st",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": null,
+    "effectB": {
+      "name": "湧き出る知識",
+      "effect": "如果自己的holo能量有5張以上，從自己的牌組抽2張牌，將1張手牌放到holo能量區。「湧き出る知識」每個回合只能使用一次。"
+    },
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_blue.png"],
+      "name": "まだまだ語り足りません",
+      "damage": 30,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-050"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-051_U.png",
+    "name": "儒烏風亭らでん",
+    "type": "成員",
+    "tag": "#DEV_IS / #ReGLOSS / #お酒",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "藍",
+    "hp": 200,
+    "bloom": "2nd",
+    "batonImage": ["icons/arts_null.png","icons/arts_null.png"],
+    "effectC": {
+      "name": "いい質問ですねぇ",
+      "effect": "從自己的牌組展示1張標示#文化的支援卡並加入手牌。將牌組重新洗牌。"
+    },
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_blue.png","icons/arts_null.png"],
+      "name": "これを言うためにホロライブに入った！",
+      "damage": "60+",
+      "specialAttackImage": "icons/tokkou_50_white.png",
+      "effect": "可以將自己的1~2張holo能量放到存檔區：每將1張holo能量放到存檔區，這個藝能傷害+50。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-051"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-052_RR.png",
+    "name": "儒烏風亭らでん",
+    "type": "成員",
+    "tag": "#DEV_IS / #ReGLOSS / #お酒",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "藍",
+    "hp": 220,
+    "bloom": "2nd",
+    "batonImage": ["icons/arts_null.png","icons/arts_null.png"],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "風情に誘われて",
+      "effect": "自己回合中，這個成員從holo能量區被放到存檔區時，將這個成員加入手牌。"
+    },
+    "art1": {
+      "image": ["icons/arts_blue.png","icons/arts_blue.png","icons/arts_null.png","icons/arts_null.png"],
+      "name": "マジ雅じゃんそれ～！",
+      "damage": 120,
+      "specialAttackImage": "icons/tokkou_50_red.png",
+      "effect": "如果自己的主推為「儒烏風亭らでん」，可以將自己的3張holo能量放到存檔區：如果自己的存檔區有5張以上標示#文化的支援卡，給予對手Debut以外的2位成員100點特殊傷害。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-052"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-053_U.png",
+    "name": "常闇トワ",
+    "type": "成員",
+    "tag": "#JP / #4期生 / #歌 / #シューター",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "藍",
+    "hp": 170,
+    "bloom": "1st",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": {
+      "name": "一緒に歌おう！",
+      "effect": "選擇自己舞台上1位標示#歌的2nd成員。這個回合中，該成員的藝能傷害+20。"
+    },
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_null.png"],
+      "name": "高め合う歌い手",
+      "damage": 20,
+      "specialAttackImage": null,
+      "effect": "如果這個藝能是這個回合使用的第三個藝能，從自己的牌組展示1張2nd「常闇トワ」並加入手牌。將牌組重新洗牌。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-053"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-054_R.png",
+    "name": "シオリ・ノヴェラ",
+    "type": "成員",
+    "tag": "#EN / #Advent",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "藍",
+    "hp": 170,
+    "bloom": "1st",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": null,
+    "effectB": {
+      "name": "魅力的な収集物",
+      "effect": "可以將自己手牌的2張支援卡放到存檔區：從自己的牌組展示1張「シオリ・ノヴェラ」並加入手牌。將牌組重新洗牌。"
+    },
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_blue.png","icons/arts_blue.png"],
+      "name": "コレクションの対価",
+      "damage": "40+",
+      "specialAttackImage": null,
+      "effect": "如果自己存檔區的支援卡有4張以上，這個藝能傷害+40。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-054"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-055_R.png",
+    "name": "フワワ・アビスガード",
+    "type": "成員",
+    "tag": "#EN / #Advent / #ケモミミ",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "藍",
+    "hp": 200,
+    "bloom": "2nd",
+    "batonImage": ["icons/arts_null.png","icons/arts_null.png"],
+    "effectC": null,
+    "effectB": {
+      "name": "フワワたちはいつも仲良し！",
+      "effect": "可以將自己存檔區的1~2張吶喊卡發送給1位與自己的主推相同卡名且標示#Advent的成員。"
+    },
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_null.png","icons/arts_null.png"],
+      "name": "シンクロアタック",
+      "damage": 100,
+      "specialAttackImage": "icons/tokkou_50_red.png",
+      "effect": "如果自己的中心成員與自己的主推相同卡名，給予對手的1位成員30點特殊傷害。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-055"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-056_C.png",
+    "name": "水宮枢",
+    "type": "成員",
+    "tag": "#DEV_IS / #FLOW GLOW",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "藍",
+    "hp": 160,
+    "bloom": "1st",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": null,
+    "effectB": {
+      "name": "8の段言ってみて",
+      "effect": "如果對手的中心成員交棒需要的無色吶喊卡數量為3以上，給予對手的1位成員20點特殊傷害。「8の段言ってみて」每個回合只能使用一次。"
+    },
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_blue.png"],
+      "name": "8×5＝45",
+      "damage": 30,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-056"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-057_R.png",
+    "name": "水宮枢",
+    "type": "成員",
+    "tag": "#DEV_IS / #FLOW GLOW",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "藍",
+    "hp": 240,
+    "bloom": "1st Buzz",
+    "batonImage": ["icons/arts_null.png","icons/arts_null.png"],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "重き愛を背負え！",
+      "effect": "[限定中心位置]如果對手的中心成員交棒需要的無色吶喊卡數量為3以上，對手的中心成員藝能需要的無色吶喊卡數量+1。"
+    },
+    "art1": {
+      "image": ["icons/arts_blue.png","icons/arts_blue.png"],
+      "name": "SNSに載せるからみんな集合！",
+      "damage": 40,
+      "specialAttackImage": null,
+      "effect": "查看自己牌組上方的3張牌。展示1張標示#FLOW GLOW的成員並加入手牌。其餘依照喜歡的順序放回牌組下方。"
+    },
+    "art2": null,
+    "extra": "這個成員被擊倒時，自己的生命值-2",
+    "id": "hBP10-057"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-058_RR.png",
+    "name": "水宮枢",
+    "type": "成員",
+    "tag": "#DEV_IS / #FLOW GLOW",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "藍",
+    "hp": 200,
+    "bloom": "2nd",
+    "batonImage": ["icons/arts_null.png","icons/arts_null.png"],
+    "effectC": {
+      "name": "もちうまい",
+      "effect": "選擇對手1位HP減少100以上的後台成員。將該成員與對手的中心成員進行替換。"
+    },
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_blue.png"],
+      "name": "ぴゃーーーーーーーー",
+      "damage": 50,
+      "specialAttackImage": "icons/tokkou_50_red.png",
+      "effect": "將自己存檔區的1張「けはい」附加給這個成員。之後，如果對手的中心成員交棒需要的無色吶喊卡數量為5以上，從自己的牌組抽1張牌。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-058"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-059_C.png",
+    "name": "一条莉々華",
+    "type": "成員",
+    "tag": "#DEV_IS / #ReGLOSS / #料理 / #語学",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紫",
+    "hp": 130,
+    "bloom": "Debut",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": null,
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_purple.png"],
+      "name": "元ヤン（グガール）",
+      "damage": 20,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": {
+      "image": ["icons/arts_purple.png","icons/arts_null.png","icons/arts_null.png"],
+      "name": "誰がおばさんじゃ！",
+      "damage": 60,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "extra": null,
+    "id": "hBP10-059"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-060_U.png",
+    "name": "一条莉々華",
+    "type": "成員",
+    "tag": "#DEV_IS / #ReGLOSS / #料理 / #語学",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紫",
+    "hp": 120,
+    "bloom": "Debut",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": {
+      "name": "しごできっぽいでしょ？",
+      "effect": "如果在自己後攻的第一個回合，從自己的牌組展示1張1st「一条莉々華」與1張「限界飯」並加入手牌。將牌組重新洗牌。"
+    },
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_null.png"],
+      "name": "社長業、絶好調！",
+      "damage": 20,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-060"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-061_C.png",
+    "name": "一条莉々華",
+    "type": "成員",
+    "tag": "#DEV_IS / #ReGLOSS / #料理 / #語学",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紫",
+    "hp": 180,
+    "bloom": "1st",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": null,
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_purple.png"],
+      "name": "弱音はここに置いていく",
+      "damage": 30,
+      "specialAttackImage": null,
+      "effect": "從自己的牌組抽1張牌，將1張手牌放到存檔區。"
+    },
+    "art2": {
+      "image": ["icons/arts_purple.png","icons/arts_null.png"],
+      "name": "リスクをバネに",
+      "damage": "50+",
+      "specialAttackImage": null,
+      "effect": "自己的初始生命值每減少1點，這個藝能傷害+10。"
+    },
+    "extra": null,
+    "id": "hBP10-061"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-062_U.png",
+    "name": "一条莉々華",
+    "type": "成員",
+    "tag": "#DEV_IS / #ReGLOSS / #料理 / #語学",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紫",
+    "hp": 150,
+    "bloom": "1st",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": null,
+    "effectB": {
+      "name": "リラックスプレジデント",
+      "effect": "從自己的牌組展示1張「莉々華が作ったご飯食べられるよね？」並加入手牌。將牌組重新洗牌。"
+    },
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_purple.png","icons/arts_null.png"],
+      "name": "てこやふ",
+      "damage": "50+",
+      "specialAttackImage": null,
+      "effect": "自己的存檔區每有1張「限界飯」，這個藝能傷害+10。"
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-062"
+  },
+  {
     "image": "cardListImages/hPR/hBP10-062_P.png",
     "name": "一条莉々華",
     "type": "成員",
@@ -47506,6 +47944,33 @@
     "art2": null,
     "extra": null,
     "id": "hBP10-062"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-063_R.png",
+    "name": "一条莉々華",
+    "type": "成員",
+    "tag": "#DEV_IS / #ReGLOSS / #料理 / #語学",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紫",
+    "hp": 170,
+    "bloom": "1st",
+    "batonImage": ["icons/arts_null.png"],
+    "effectC": {
+      "name": "社長からの招集",
+      "effect": "查看自己牌組上方的3張牌。展示1張標示#ReGLOSS的成員並加入手牌。其餘依照喜歡的順序放回牌組下方。"
+    },
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": ["icons/arts_purple.png],
+      "name": "いいこと思いついた！！",
+      "damage": 30,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-063"
   },
   {
     "image": "cardListImages/hEB01/hEB01-001_OSR.png",
